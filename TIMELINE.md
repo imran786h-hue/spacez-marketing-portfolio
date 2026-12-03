@@ -2,7 +2,7 @@
 
 [Back to overview](README.md)
 
-Month by month, Dec 2025 to Nov 2026. Work only, no performance figures.
+Month by month, Dec 2025 to Dec 2026. Work only, no performance figures.
 
 ### December 2025
 - Joined Spacez as Marketing Manager in Bengaluru
@@ -71,3 +71,6 @@ Month by month, Dec 2025 to Nov 2026. Work only, no performance figures.
 - Villa supply creative refresh: rebuilt all eight ads to match the brand's live ad style (curved green banner with the headline set on the curve, cream offer badge, house logo), chose the strongest photos from the Mumbai villa galleries, and rewrote the copy in a plainer, more personal voice after reviewing how other villa operators pitch to owners in the Meta Ad Library
 - Lead sheet for the villa supply funnel: a Google Sheet that pulls referral and homeowner form emails in every 15 minutes with read-only mail access, newest first, with status, owner and follow-up columns for the sales team, test entries greyed out, and a short how-to tab
 - ChatGPT Ads audit and refresh: reviewed both live city campaigns end to end (conversion event, bid strategy, tracking, diagnostics), found that booking events were not being matched back to ad clicks and wrote up the site-side fixes, aligned the ad group UTM source with the campaign so reports stop splitting, caught and archived a creative that reused another ad's photo, and added a multi-image carousel per city built from different real villa photos with every claim checked against the live listing pages
+
+### December 2026
+- Christmas and New Year's Eve villa blog post for Bengaluru, Mumbai and Hyderabad, built on the 2026 calendar (Christmas and New Year's Day both fall on a Friday, so four days of leave gives ten days off): pool villas split by occasion (calm family houses for Christmas, party-ready houses for 31st night), a per-head cost table, a worked example of how a longer stay moves the booking into a bigger bank-card discount, a Christmas Day plan, one city outing each, and 10 FAQs written as direct answers for AI search. Every villa fact checked on the live listing pages, real villa photos
