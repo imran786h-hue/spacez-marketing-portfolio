@@ -117,6 +117,7 @@ Reusable templates I built at Spacez, cleaned of company data.
 - [Google Business Profile listing standard](playbooks/gbp-listing-standard.md)
 - [Blog SEO and schema checklist](playbooks/blog-seo-checklist.md)
 - [Negative keyword themes for a villa rental brand](playbooks/negative-keyword-themes.md)
+- [Ad creative safe zone ("green zone")](playbooks/ad-creative-safe-zone.md)
 
 ## Code samples
 
