@@ -39,10 +39,10 @@ Two things stood out in the first audit:
 
 ## Result
 
-- ₹8.6 lakh (44%) of inefficient spend removed in Q1 2026
-- Monthly spend down 61%, from ₹9.9 lakh to ₹3.8 lakh, by Q2 2026
+- 44% of spend removed as inefficient in Q1 2026
+- Monthly spend down 61% by Q2 2026
 - ROAS from 5.2x at takeover to 7.3x in Q1, 10.4x in Q2 and a 15.7x peak in Q3 2026
-- CAC down 48%, CTR from 8% to 15%
+- CTR from 8% to 15%
 - Direct booking revenue up 30% across 12 Google Ads campaigns
 
 <sub>Self-reported. 15.7x is a peak, not an average.</sub>

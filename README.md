@@ -22,19 +22,19 @@ This repo is my record of that work: what I built, why, and how. I wrote it so a
 
 ## Results at a glance
 
-| 61% | 5.2x to 15.7x | 48% | 8% to 15% |
+| 61% | 5.2x to 15.7x | 30% | 8% to 15% |
 |:---:|:---:|:---:|:---:|
-| Google Ads spend cut<br>₹9.9L to ₹3.8L a month | ROAS from takeover<br>to Q3 2026 peak | CAC reduction | CTR lift from<br>A/B testing |
+| Google Ads spend cut<br>while ROAS went up | ROAS from takeover<br>to Q3 2026 peak | Lift in direct<br>booking revenue | CTR lift from<br>A/B testing |
 
-- Rebuilt an under-performing Google Ads account. Removed ₹8.6 lakh (44%) of inefficient spend in Q1 2026
-- Cut monthly Google Ads spend 61%, from ₹9.9 lakh to ₹3.8 lakh, while ROAS rose from 5.2x to 10.4x by Q2
+- Rebuilt an under-performing Google Ads account. Removed 44% of spend as inefficient in Q1 2026
+- Cut monthly Google Ads spend 61% while ROAS rose from 5.2x to 10.4x by Q2
 - Lifted direct booking revenue 30% through 12 Google Ads campaigns, reducing dependence on OTAs
 - Improved CTR from 8% to 15% with disciplined A/B testing
 - Built a Reddit-supported AEO programme. Within 3 months the brand was recommended in ChatGPT, Gemini and Claude for selected Bengaluru luxury-stay queries
 - Built a Claude and MCP optimisation engine and a Google Ads script that filters irrelevant search terms. Saves about 2 to 3 hours a day
 - Grew organic bookings from 10 to 20 a month through SEO and AEO: 45 blog posts, 3 Reddit accounts, 56 Google Business Profiles, with new villas added every month
 
-<sub>Spend and CAC figures by Q2 2026. ROAS went 5.2x at takeover, 7.3x in Q1, 10.4x in Q2 and peaked at 15.7x in Q3 2026. 15.7x is a peak, not an average. Figures are self-reported. Account IDs, guest data, internal links and team details stay private.</sub>
+<sub>Spend figure by Q2 2026. ROAS went 5.2x at takeover, 7.3x in Q1, 10.4x in Q2 and peaked at 15.7x in Q3 2026. 15.7x is a peak, not an average. Figures are self-reported. Budgets, billing, customer cost, account IDs, guest data, internal links and team details stay private.</sub>
 
 ---
 
