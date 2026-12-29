@@ -87,3 +87,4 @@ Month by month, Dec 2025 to Dec 2026. Work only, no performance figures.
 - Blog post drafted on who pays what when friends share a villa: nine rulings readers can argue with, a worked cost split and a copy-paste message for the WhatsApp group
 - Final New Year's Eve ads refresh: Meta ads for Bengaluru and Mumbai rebuilt around villas still open on the 31st, with every photo checked in a separate review
 - Blog post published on the [long weekends of 2027](https://blog.spacez.co/stay/long-weekends-2027-bengaluru-mumbai-hyderabad-leave-plan/) for Bengaluru, Mumbai and Hyderabad: a city scorecard, the best single leave day for each city, a copy-paste leave request and FAQ structured data for search and AI answers
+- Indiranagar neighbourhood guide on the blog turned into a booking path: matching villas, real photos, dated prices and direct-answer FAQs added without changing the original text
